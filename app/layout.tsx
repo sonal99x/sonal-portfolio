@@ -19,7 +19,7 @@ export const metadata: Metadata = {
   },
   twitter: { card: "summary", creator: "@sonalshaminda" },
   icons: {
-    icon: "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='32' fill='none' stroke='%23FFC800' stroke-width='6'/%3E%3Ctext x='50' y='60' font-size='30' text-anchor='middle' fill='%23121826' font-family='sans-serif' font-weight='700'%3ESF%3C/text%3E%3C/svg%3E",
+    icon: "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='40' fill='%23121826' stroke='%23FFC800' stroke-width='8'/%3E%3Ctext x='50' y='62' font-size='34' text-anchor='middle' fill='%23ffffff' font-family='sans-serif' font-weight='700'%3ESF%3C/text%3E%3C/svg%3E",
   },
 };
 
