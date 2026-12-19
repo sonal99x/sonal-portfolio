@@ -10,7 +10,7 @@ export const metadata: Metadata = {
   title: "Sonal Fernando — Software Engineer & AI Engineer",
   description:
     "Product builder, software engineer, innovator and AI engineer building modern, scalable digital products.",
-  metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL || "https://sonalfernando.vercel.app"),
+  metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL || "https://sonalfernando.com"),
   openGraph: {
     title: "Sonal Fernando — Software Engineer & AI Engineer",
     description: "Full-stack engineer building fast, reliable web products and AI features.",
