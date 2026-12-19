@@ -1,0 +1,9 @@
+.vercel
+node_modules
+.next
+next-env.d.ts
+
+.next-*
+tsconfig.tsbuildinfo
+*.tsbuildinfo
+public/Sonal_Fernando_CV.pdf
