@@ -5,11 +5,11 @@ import { MagneticButton } from "./motion";
 
 const LINKS = [
   { id: "home", href: "/", label: "Home" },
-  { id: "about", href: "/#about", label: "About" },
-  { id: "experience", href: "/#experience", label: "Experience" },
+  { id: "about", href: "/about", label: "About" },
+  { id: "experience", href: "/experience", label: "Experience" },
   { id: "projects", href: "/projects", label: "Projects" },
-  { id: "services", href: "/#services", label: "Services" },
-  { id: "contact", href: "/#contact", label: "Contact" },
+  { id: "services", href: "/services", label: "Services" },
+  { id: "contact", href: "/contact", label: "Contact" },
 ];
 
 export default function SiteNav({ active }: { active?: string }) {

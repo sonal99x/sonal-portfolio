@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import ScrollFX from "../components/LazyScrollFX";
 import SiteNav from "../components/SiteNav";
+import Footer from "../components/Footer";
 import ProjectCard from "../components/ProjectCard";
 import { PROJECTS } from "../data/projects";
 
@@ -25,6 +26,7 @@ export default function ProjectsPage() {
         </div>
       </div>
     </main>
+    <Footer />
     </>
   );
 }

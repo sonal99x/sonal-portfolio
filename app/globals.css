@@ -786,3 +786,8 @@ img, svg, video { max-width:100%; }
 .footer .social a { width:38px; height:38px; min-height:0; }
 .footer-bottom { margin-top:26px; padding-top:14px; }
 @media (max-width:860px){ .footer { padding-top:30px; } .footer-top { gap:22px; } .footer-col a { padding-block:3px; } }
+
+/* ===== Separate pages ===== */
+.page-main { padding-top:78px; min-height:calc(100vh - 260px); }
+@media (max-width:860px){ .page-main { padding-top:64px; } }
+.page-main .exp-title, .page-main .contact h1 { text-align:left; }
