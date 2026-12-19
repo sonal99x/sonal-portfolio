@@ -6,6 +6,7 @@ import ProjectCard from "./components/ProjectCard";
 import { PROJECTS } from "./data/projects";
 import ScrollFX from "./components/LazyScrollFX";
 import Footer from "./components/Footer";
+import ContactSection from "./components/sections/ContactSection";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import { ParallaxLayer, MagneticButton } from "./components/motion";
@@ -147,7 +148,7 @@ export default function Home() {
       },
       { threshold: 0, rootMargin: "-45% 0px -50% 0px" }
     );
-    const sectionIds = ["hero", "projects"];
+    const sectionIds = ["hero", "projects", "contact"];
     sectionIds.forEach((id) => {
       const el = document.getElementById(id);
       if (el) navObserver.observe(el);
@@ -183,7 +184,7 @@ export default function Home() {
         <a href="/experience">Experience</a>
         <a href="#projects" data-nav-id="projects">Projects</a>
         <a href="/services">Services</a>
-        <a href="/contact">Contact</a>
+        <a href="#contact" data-nav-id="contact">Contact</a>
       </div>
       <div className="nav-actions">
         <MagneticButton href="mailto:hello@sonalfernando.com" className="btn btn-primary btn-sm">Let's Talk <span aria-hidden>↗</span></MagneticButton>
@@ -198,7 +199,7 @@ export default function Home() {
     <a href="/experience">Experience</a>
     <a href="#projects" data-nav-id="projects">Projects</a>
     <a href="/services">Services</a>
-    <a href="/contact">Contact</a>
+    <a href="#contact" data-nav-id="contact">Contact</a>
   </div>
 
   <section id="hero" className="hero">
@@ -261,6 +262,7 @@ export default function Home() {
   </div>
 
 
+  <ContactSection />
   <Footer />
 </div>
 
