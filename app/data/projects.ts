@@ -15,6 +15,4 @@ export const PROJECTS: Project[] = [
   { name: "Sath Hiru Fireworks", desc: "Corporate site for a licensed fireworks manufacturer and distributor, covering their product range and dealer network.", stack: "Web app · Next.js", href: "https://sathhirufireworks.com", image: "/projects/sathhiru.jpg" },
   { name: "RS Interiors", desc: "Website for a luxury interior design and bespoke furniture studio, built to showcase their corporate and commercial portfolio.", stack: "Web app · Next.js · Tailwind CSS", href: "https://rsinteriorslk.com", image: "/projects/rs.jpg" },
   { name: "Lanka Relief", desc: "Emergency relief platform that connects donors directly with verified victims, with a Sinhala, Tamil and English interface and WhatsApp integration.", stack: "MERN · WhatsApp integration", href: "https://lanka-relief.vercel.app/", image: "/projects/lankarelief.jpg" },
-  { name: "creator.lk", desc: "Social media and freelance marketplace platform. I built the microservice backend and improved the Next.js frontend.", stack: "Next.js · Node.js · PostgreSQL · Docker", href: "https://creator.lk" },
-  { name: "ReGo", desc: "Sri Lankan online marketplace for buying and selling goods and services, with listings, search filtering and SEO.", stack: "Next.js · React · TypeScript", href: "https://rego.lk" },
 ];

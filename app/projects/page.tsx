@@ -8,7 +8,7 @@ import { PROJECTS } from "../data/projects";
 
 export const metadata: Metadata = {
   title: "Projects",
-  description: "Websites, e-commerce stores and AI products built by Sonal Fernando: Greenfield Global, Deetage, Velora, Ceylon Drift, creator.lk, ReGo and more.",
+  description: "Websites, e-commerce stores and AI products built by Sonal Fernando: Greenfield Global, Deetage, Velora, Ceylon Drift, Lanka Relief and more.",
   alternates: { canonical: "/projects" },
   openGraph: { title: "Projects | Sonal Fernando", url: "/projects", type: "website", images: ["/opengraph-image"] },
 };
