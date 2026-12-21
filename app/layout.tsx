@@ -9,7 +9,7 @@ const script = Mrs_Saint_Delafield({ subsets: ["latin"], weight: "400", display:
 const SITE = process.env.NEXT_PUBLIC_SITE_URL || "https://sonalfernando.com";
 const TITLE = "Sonal Fernando — Software Engineer & AI Engineer in Sri Lanka";
 const DESC =
-  "Sonal Fernando is a full-stack software engineer and AI engineer in Sri Lanka. I build fast Next.js and React web apps, mobile apps, APIs and LLM / RAG features. Available for freelance and full-time work.";
+  "Full-stack and AI engineer in Sri Lanka. I build fast Next.js and React web apps, mobile apps, APIs and LLM / RAG features. Open to freelance and full-time work.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE),
@@ -35,6 +35,10 @@ export const metadata: Metadata = {
   },
   twitter: { card: "summary_large_image", creator: "@sonalshaminda", title: TITLE, description: DESC },
   category: "technology",
+  verification: {
+    google: process.env.NEXT_PUBLIC_GOOGLE_VERIFICATION,
+    other: process.env.NEXT_PUBLIC_BING_VERIFICATION ? { "msvalidate.01": process.env.NEXT_PUBLIC_BING_VERIFICATION } : undefined,
+  },
 };
 
 const jsonLd = {

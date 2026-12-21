@@ -262,7 +262,7 @@ export default function Home() {
   </div>
 
 
-  <ContactSection />
+  <ContactSection heading="h2" />
   <Footer />
 </div>
 

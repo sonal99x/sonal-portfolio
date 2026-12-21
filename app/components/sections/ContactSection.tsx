@@ -1,14 +1,15 @@
 import { Mail, MapPin, Phone } from "lucide-react";
 import ContactForm from "../ContactForm";
 
-export default function ContactSection() {
+export default function ContactSection({ heading = "h1" }: { heading?: "h1" | "h2" }) {
+  const H = heading;
   return (
     <>
   <section id="contact" className="contact">
     <div className="container contact-grid">
       <div className="contact-info">
         <p className="eyebrow">Contact</p>
-        <h1 className="exp-title">Let's build something <span className="hl">together</span>.</h1>
+        <H className="exp-title">Let's build something <span className="hl">together</span>.</H>
         <p className="contact-lead">Have a project in mind, or looking to hire? Send me a message and I'll get back to you.</p>
       <ul className="contact-list">
         <li><Mail size={20} /><div><span>Email</span><a href="mailto:hello@sonalfernando.com">hello@sonalfernando.com</a></div></li>
